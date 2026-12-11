@@ -1,0 +1,167 @@
+{
+    "title": "Elige el look de Mycleth",
+    "question": "Elige una dirección, pide otra o pídeme lo de siempre.",
+    "options": [
+        {
+            "id": "assigned",
+            "kind": "assigned",
+            "label": "Cartulinas de tianguis",
+            "kicker": "THE ROLL",
+            "lineage": "Cartulinas fosforescentes rotuladas a mano en tianguis y locales de CDMX",
+            "thesis": "Como los letreros fosforescentes de un tianguis, pero anunciando apps, páginas y redes.",
+            "palette": [
+                "#2b2f31",
+                "#27d6e4",
+                "#1aa3b5",
+                "#fff04a",
+                "#ff5fa2",
+                "#36e27a"
+            ],
+            "materials": [
+                "cartulina fosforescente",
+                "rotulado a mano",
+                "chinchetas sobre lámina"
+            ],
+            "viewport": "Un muro de lámina carbón con una cartulina cian grande (la promesa), una cartulina verde que es el botón de WhatsApp y una cartulina por servicio.",
+            "risk": "Puede leerse informal o barato si el rotulado se hace tímido o si las cartulinas se sienten de plantilla.",
+            "raised": [
+                {
+                    "from": "challenger-orienteering",
+                    "raise": "Cada servicio tiene una sola marca y un solo color fijo que se repite en toda la página, como una leyenda."
+                },
+                {
+                    "from": "challenger-oscilloscope",
+                    "raise": "Todas las cartulinas miden en un mismo módulo de retícula, aunque estén chuecas."
+                },
+                {
+                    "from": "challenger-kaiju",
+                    "raise": "La página sigue un orden fijo: promesa, servicios, clientes, cómo trabajamos, WhatsApp."
+                }
+            ],
+            "html": ".impeccable/decision/assigned.html",
+            "comp": ".impeccable/mocks/decision/assigned.png"
+        },
+        {
+            "id": "model-pick",
+            "kind": "pick",
+            "label": "Mapa de líneas",
+            "kicker": "IMPECCABLE’S PICK",
+            "lineage": "Diagramas de líneas del transporte de CDMX y los circuitos del propio logo",
+            "thesis": "Como un mapa de metro donde cada servicio es una estación y tu negocio es el transbordo.",
+            "palette": ["#f6f7f6", "#2e3436", "#1aa3b5", "#4ccbe0"],
+            "materials": [
+                "líneas gruesas de color",
+                "estaciones con pictogramas",
+                "fondo blanco plano"
+            ],
+            "viewport": "Titular a la izquierda y, a la derecha, un diagrama de líneas turquesa, cian y carbón con 'Tu negocio' como transbordo y WhatsApp como terminal.",
+            "risk": "Es la dirección más familiar: los diagramas de líneas y circuitos son donde aterriza la mayoría de webs de tecnología.",
+            "html": ".impeccable/decision/pick.html",
+            "comp": ".impeccable/mocks/decision/model-pick.png"
+        },
+        {
+            "id": "challenger-risograph",
+            "kind": "challenger",
+            "catalogId": "risograph-web-system",
+            "label": "Impresión riso",
+            "verdict": "competitive",
+            "lineage": "Impresión risográfica de tintas planas",
+            "thesis": "Como un volante impreso en dos tintas que se desfasan un poquito.",
+            "palette": ["#f3eee4", "#1aa3b5", "#ff5fa2", "#2e3436"],
+            "materials": ["tinta plana", "grano de impresión", "papel"],
+            "viewport": "Titular en tinta turquesa sobre papel, servicios como formas recortadas en dos tintas.",
+            "case": "Se lee clara, pero un dueño de negocio no se reconoce en la cultura de fanzine.",
+            "risk": "Puede verse como proyecto de diseño y no como empresa de tecnología."
+        },
+        {
+            "id": "challenger-orienteering",
+            "kind": "challenger",
+            "catalogId": "notation-diagram-systems-orienteering-map",
+            "label": "Mapa de orientación",
+            "verdict": "declined",
+            "lineage": "Mapas de carrera de orientación",
+            "thesis": "Servicios como puntos de control en un mapa topográfico.",
+            "palette": ["#ffffff", "#a8c66c", "#b5651d", "#9b30b0"],
+            "materials": ["curvas de nivel", "leyenda simbólica"],
+            "viewport": "Mapa topográfico con recorrido morado entre servicios.",
+            "case": "El público no se reconoce en un mapa deportivo y la oferta se vuelve un acertijo.",
+            "kept": "La disciplina de leyenda: un símbolo y color fijo por servicio.",
+            "risk": "Confuso para quien solo quiere cotizar."
+        },
+        {
+            "id": "challenger-kaiju",
+            "kind": "challenger",
+            "catalogId": "pop-culture-shelf-kaiju-broadcast-alert",
+            "label": "Alerta de transmisión",
+            "verdict": "declined",
+            "lineage": "Avisos de emergencia de cine de monstruos",
+            "thesis": "La página como boletín de alerta con franjas rojas.",
+            "palette": ["#8a8a8a", "#d7261e", "#ffffff"],
+            "materials": ["noticiero gris", "franjas de alerta"],
+            "viewport": "Cartel de alerta a pantalla completa.",
+            "case": "Alarma y urgencia contradicen el trato cercano.",
+            "kept": "El orden fijo de transmisión aplicado a la secuencia de la página.",
+            "risk": "Ansioso y fuera de tono."
+        },
+        {
+            "id": "challenger-oscilloscope",
+            "kind": "challenger",
+            "catalogId": "scientific-notation-oscilloscope-signal-bench",
+            "label": "Osciloscopio",
+            "verdict": "declined",
+            "lineage": "Instrumentos de laboratorio",
+            "thesis": "Trazos verdes de fósforo sobre retícula negra.",
+            "palette": ["#0b0f0c", "#39ff7a", "#ffb000"],
+            "materials": ["vidrio", "fósforo", "retícula"],
+            "viewport": "Pantalla de instrumento con lecturas.",
+            "case": "Justo lo 'demasiado técnico' que pediste evitar.",
+            "kept": "Todo medido contra una sola retícula.",
+            "risk": "Asusta al dueño de negocio."
+        },
+        {
+            "id": "challenger-city-fold",
+            "kind": "challenger",
+            "catalogId": "dream-surreal-impossible-worlds-sleeping-city-fold",
+            "label": "Ciudad dormida",
+            "verdict": "declined",
+            "lineage": "Ilustración surrealista",
+            "thesis": "Una ciudad que se dobla como cobija.",
+            "palette": ["#141b3a", "#e8c25a", "#f2f2f2"],
+            "materials": ["costura", "noche"],
+            "viewport": "Ciudad nocturna plegada.",
+            "case": "Poético pero no explica qué vendes.",
+            "kept": "Cada zona con su propio color, aplicado a cada servicio.",
+            "risk": "Oculta la oferta."
+        },
+        {
+            "id": "challenger-versailles",
+            "kind": "challenger",
+            "catalogId": "architecture-inhabitable-space-versailles-bosquet-vistas",
+            "label": "Jardines reales",
+            "verdict": "declined",
+            "lineage": "Jardines formales franceses",
+            "thesis": "Ejes simétricos y fuentes doradas.",
+            "palette": ["#3f5a2f", "#d8c9a3", "#b8902e"],
+            "materials": ["seto", "grava", "bronce"],
+            "viewport": "Vista axial de jardín.",
+            "case": "Lujo europeo, opuesto al trato directo de CDMX.",
+            "kept": "Lectura axial y ordenada.",
+            "risk": "Pretencioso."
+        }
+    ],
+    "reroll": { "registers": ["safer", "bolder"] },
+    "buildPath": { "value": "code" },
+    "canon": true,
+    "canonCard": {
+        "kind": "canon",
+        "label": "Lo de siempre",
+        "thesis": "La web típica de agencia de tecnología, muy bien hecha.",
+        "palette": ["#ffffff", "#2e3436", "#1aa3b5"],
+        "materials": ["retícula limpia", "foto o ilustración de producto"],
+        "viewport": "Menú arriba, titular y botón a la izquierda, imagen a la derecha, logos de clientes abajo.",
+        "risk": "Se parece a la competencia a propósito.",
+        "html": ".impeccable/decision/canon.html",
+        "comp": ".impeccable/mocks/decision/canon.png"
+    },
+    "steer": true
+}

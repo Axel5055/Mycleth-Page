@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T17:00:00-06:00",
+  "title": "Design System: Mycleth",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#f6f8f8",
+        "tonalRamp": [
+          "#1f2626",
+          "#353e3f",
+          "#56605f",
+          "#7a8584",
+          "#a2abab",
+          "#c8cfcf",
+          "#e6ebeb",
+          "#f6f8f8"
+        ]
+      },
+      "paper-deep": {
+        "role": "neutral",
+        "displayName": "Paper Deep",
+        "canonical": "#edf2f2"
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "canonical": "#ffffff"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "#dfe6e7"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#263033",
+        "tonalRamp": [
+          "#1c2427",
+          "#263033",
+          "#3f4a4e",
+          "#5a6669",
+          "#808c8f",
+          "#a9b4b7",
+          "#d2dadc",
+          "#eef2f3"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Ink Soft",
+        "canonical": "#3f4a4e"
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "canonical": "#5a6669"
+      },
+      "teal-50": {
+        "role": "primary",
+        "displayName": "Teal Wash",
+        "canonical": "#e6f4f6"
+      },
+      "teal-100": {
+        "role": "primary",
+        "displayName": "Teal Mist",
+        "canonical": "#c9e9ee"
+      },
+      "teal-500": {
+        "role": "primary",
+        "displayName": "Logo Teal",
+        "canonical": "#1597a8"
+      },
+      "teal-600": {
+        "role": "primary",
+        "displayName": "Action Teal",
+        "canonical": "#0f7f8f",
+        "tonalRamp": [
+          "#063840",
+          "#0b6774",
+          "#0f7f8f",
+          "#1597a8",
+          "#4fb4c2",
+          "#8fd0d9",
+          "#c9e9ee",
+          "#e6f4f6"
+        ]
+      },
+      "teal-700": {
+        "role": "primary",
+        "displayName": "Deep Teal",
+        "canonical": "#0b6774"
+      },
+      "cyan-300": {
+        "role": "secondary",
+        "displayName": "Signal Cyan",
+        "canonical": "#6fd3e6"
+      },
+      "cyan-400": {
+        "role": "secondary",
+        "displayName": "Node Cyan",
+        "canonical": "#3ec3d8",
+        "tonalRamp": [
+          "#0c3a42",
+          "#17606c",
+          "#2190a3",
+          "#3ec3d8",
+          "#6fd3e6",
+          "#9fe2ee",
+          "#ccf0f6",
+          "#ebf9fc"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Night",
+        "canonical": "#1c2427",
+        "tonalRamp": [
+          "#141a1c",
+          "#1c2427",
+          "#252f33",
+          "#36444a",
+          "#55666c",
+          "#7f9297",
+          "#a9bcc1",
+          "#dbe4e6"
+        ]
+      },
+      "night-raised": {
+        "role": "neutral",
+        "displayName": "Night Raised",
+        "canonical": "#252f33"
+      },
+      "night-line": {
+        "role": "neutral",
+        "displayName": "Night Line",
+        "canonical": "#36444a"
+      },
+      "night-muted": {
+        "role": "neutral",
+        "displayName": "Night Muted",
+        "canonical": "#a9bcc1"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline only; 2.75rem mobile, 3.75rem lg, 4rem xl; word blur-in on load."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings; 2.25rem mobile, 3rem sm; closing band 3.75rem."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Service and step names; 1.5rem, services 1.75rem from sm."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Hero subhead and section descriptions; 1.125rem mobile, 1.25rem sm."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Service and step descriptions, max 60ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Nav, trust line, inline links, small buttons; 500 to 600 weight."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Mock metadata and figcaption."
+      },
+      "numeral": {
+        "displayName": "Numeral",
+        "purpose": "Process step numbers; Action Teal, tabular figures."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card",
+        "value": "0 1px 2px rgb(38 48 51 / 0.06), 0 8px 24px -6px rgb(38 48 51 / 0.12)",
+        "purpose": "Resting cards such as the POS panel."
+      },
+      {
+        "name": "float",
+        "value": "0 2px 4px rgb(38 48 51 / 0.08), 0 24px 48px -12px rgb(38 48 51 / 0.28)",
+        "purpose": "Chat phone card and mobile floating WhatsApp button."
+      },
+      {
+        "name": "teal-glow",
+        "value": "0 1px 2px rgb(11 103 116 / 0.3), 0 8px 20px -8px rgb(11 103 116 / 0.6)",
+        "purpose": "Teal WhatsApp buttons at rest."
+      },
+      {
+        "name": "teal-glow-hover",
+        "value": "0 1px 2px rgb(11 103 116 / 0.3), 0 12px 28px -8px rgb(11 103 116 / 0.7)",
+        "purpose": "Teal WhatsApp buttons on hover."
+      },
+      {
+        "name": "inverse-lift",
+        "value": "0 8px 24px -8px rgb(0 0 0 / 0.35)",
+        "purpose": "White button on the teal closing band."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All authored transitions and entrances."
+      },
+      {
+        "name": "duration-interactive",
+        "value": "300ms",
+        "purpose": "Button, icon tile, arrow and logo hover transitions."
+      },
+      {
+        "name": "duration-float",
+        "value": "500ms",
+        "purpose": "Floating WhatsApp button show and hide."
+      },
+      {
+        "name": "bubble-in",
+        "value": "450ms ease-out-expo; from opacity 0, translateY(10px) scale(0.98); 250ms first delay, 180ms stagger",
+        "purpose": "Chat bubbles rising in sequence; disabled under reduced motion."
+      },
+      {
+        "name": "headline-blur-in",
+        "value": "SplitText words, blur effect, 0.6s, 35ms stagger, on load",
+        "purpose": "Hero headline only, the one authored headline motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      },
+      {
+        "name": "xl",
+        "value": "1280px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "WhatsApp Button",
+      "kind": "button",
+      "refersTo": "button-whatsapp",
+      "description": "The one primary action: a teal pill that opens a WhatsApp conversation.",
+      "html": "<a class=\"ds-btn-wa\" href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7.9 20A9 9 0 1 0 4 16.1L2 22Z\"/><path d=\"M8.5 10.5c.4 1.6 1.6 3 3.2 3.6l.9-.9a.8.8 0 0 1 .8-.2l1.6.5a.8.8 0 0 1 .5.8v.9a1 1 0 0 1-1.1 1A6.7 6.7 0 0 1 8 9.6a1 1 0 0 1 1-1.1h.9a.8.8 0 0 1 .8.5l.4 1.6a.8.8 0 0 1-.2.8Z\"/></svg>Escríbenos por WhatsApp</a>",
+      "css": ".ds-btn-wa { display: inline-flex; align-items: center; justify-content: center; gap: 10px; height: 56px; padding: 0 28px; border-radius: 9999px; background: #0f7f8f; color: #fff; font-family: 'Barlow', ui-sans-serif, system-ui, sans-serif; font-size: 17px; font-weight: 600; text-decoration: none; box-shadow: 0 1px 2px rgb(11 103 116 / 0.3), 0 8px 20px -8px rgb(11 103 116 / 0.6); transition: background-color 300ms cubic-bezier(0.16,1,0.3,1), box-shadow 300ms cubic-bezier(0.16,1,0.3,1), transform 300ms cubic-bezier(0.16,1,0.3,1); } .ds-btn-wa svg { width: 20px; height: 20px; } .ds-btn-wa:hover { background: #0b6774; box-shadow: 0 1px 2px rgb(11 103 116 / 0.3), 0 12px 28px -8px rgb(11 103 116 / 0.7); } .ds-btn-wa:focus-visible { outline: 2px solid #1597a8; outline-offset: 3px; } .ds-btn-wa:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "WhatsApp Button Small",
+      "kind": "button",
+      "refersTo": "button-whatsapp-small",
+      "description": "Nav-size WhatsApp pill.",
+      "html": "<a class=\"ds-btn-wa-sm\" href=\"#\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7.9 20A9 9 0 1 0 4 16.1L2 22Z\"/></svg>WhatsApp</a>",
+      "css": ".ds-btn-wa-sm { display: inline-flex; align-items: center; gap: 10px; height: 44px; padding: 0 20px; border-radius: 9999px; background: #0f7f8f; color: #fff; font-family: 'Barlow', ui-sans-serif, system-ui, sans-serif; font-size: 15px; font-weight: 600; text-decoration: none; box-shadow: 0 1px 2px rgb(11 103 116 / 0.3), 0 8px 20px -8px rgb(11 103 116 / 0.6); transition: background-color 300ms cubic-bezier(0.16,1,0.3,1); } .ds-btn-wa-sm svg { width: 18px; height: 18px; } .ds-btn-wa-sm:hover { background: #0b6774; } .ds-btn-wa-sm:focus-visible { outline: 2px solid #1597a8; outline-offset: 3px; } .ds-btn-wa-sm:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Inverse Button",
+      "kind": "button",
+      "refersTo": "button-inverse",
+      "description": "White pill used on the teal closing band.",
+      "html": "<div class=\"ds-teal-ground\"><a class=\"ds-btn-inverse\" href=\"#\">Escríbenos por WhatsApp</a></div>",
+      "css": ".ds-teal-ground { background: #0b6774; padding: 32px; } .ds-btn-inverse { display: inline-flex; align-items: center; height: 56px; padding: 0 28px; border-radius: 9999px; background: #fff; color: #0b6774; font-family: 'Barlow', ui-sans-serif, system-ui, sans-serif; font-size: 17px; font-weight: 600; text-decoration: none; box-shadow: 0 8px 24px -8px rgb(0 0 0 / 0.35); transition: background-color 300ms cubic-bezier(0.16,1,0.3,1); } .ds-btn-inverse:hover { background: #e6f4f6; } .ds-btn-inverse:focus-visible { outline: 2px solid #6fd3e6; outline-offset: 3px; } .ds-btn-inverse:active { transform: translateY(1px); }"
+    },
+    {
+      "name": "Action Link",
+      "kind": "custom",
+      "refersTo": "link-action",
+      "description": "Deep teal text link with a sliding arrow.",
+      "html": "<a class=\"ds-link\" href=\"#\">Ver servicios<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m13 6 6 6-6 6\"/></svg></a>",
+      "css": ".ds-link { display: inline-flex; align-items: center; gap: 8px; color: #0b6774; font-family: 'Barlow', ui-sans-serif, system-ui, sans-serif; font-size: 17px; font-weight: 600; text-decoration: none; text-underline-offset: 4px; } .ds-link svg { width: 18px; height: 18px; transition: transform 300ms cubic-bezier(0.16,1,0.3,1); } .ds-link:hover { text-decoration: underline; } .ds-link:hover svg { transform: translateX(2px); } .ds-link:focus-visible { outline: 2px solid #1597a8; outline-offset: 3px; border-radius: 6px; }"
+    },
+    {
+      "name": "Service Row",
+      "kind": "card",
+      "refersTo": "icon-tile",
+      "description": "Divided list row with a teal icon tile that fills on hover.",
+      "html": "<div class=\"ds-service\"><span class=\"ds-tile\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"6\" y=\"2\" width=\"12\" height=\"20\" rx=\"2.5\"/><path d=\"M11 18h2\"/></svg></span><div><h3 class=\"ds-service-title\">Aplicaciones</h3><p class=\"ds-service-body\">Apps y sistemas web hechos a la medida de cómo trabaja tu negocio.</p></div></div>",
+      "css": ".ds-service { display: grid; grid-template-columns: auto 1fr; gap: 12px 20px; padding: 32px 0; border-top: 1px solid #dfe6e7; border-bottom: 1px solid #dfe6e7; background: #f6f8f8; } .ds-tile { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 12px; background: #e6f4f6; color: #0b6774; transition: background-color 300ms, color 300ms; } .ds-tile svg { width: 24px; height: 24px; } .ds-service:hover .ds-tile { background: #0f7f8f; color: #fff; } .ds-service-title { margin: 0; font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif; font-size: 1.75rem; font-weight: 600; color: #263033; } .ds-service-body { margin: 8px 0 0; font-family: 'Barlow', sans-serif; line-height: 1.625; color: #5a6669; max-width: 60ch; }"
+    },
+    {
+      "name": "Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "White hairline card with 16px radius.",
+      "html": "<div class=\"ds-card\"><p><strong>También marketing digital:</strong> te ayudamos a que más clientes encuentren tu negocio.</p></div>",
+      "css": ".ds-card { border: 1px solid #dfe6e7; border-radius: 16px; background: #fff; padding: 20px; font-family: 'Barlow', sans-serif; font-size: 15px; line-height: 1.625; color: #3f4a4e; } .ds-card p { margin: 0; } .ds-card strong { color: #263033; font-weight: 600; }"
+    },
+    {
+      "name": "Night Node",
+      "kind": "custom",
+      "refersTo": "node-badge",
+      "description": "Night-band node sequence: outlined cyan nodes joined by per-item connectors, ending at a filled cyan terminal node.",
+      "html": "<div class=\"ds-night\"><ol class=\"ds-nodes\"><li><span class=\"ds-conn\"></span><span class=\"ds-node\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"7.5\" rx=\"2\"/><rect x=\"3\" y=\"13.5\" width=\"18\" height=\"7.5\" rx=\"2\"/><path d=\"M7 6.75h.01M7 17.25h.01M11 6.75h6M11 17.25h6\"/></svg></span><h3>Servidores</h3><p>Configuramos e instalamos tu servidor.</p></li><li><span class=\"ds-node ds-node-terminal\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3.5 9 5 4h14l1.5 5\"/><path d=\"M3.5 9h17a2.8 2.8 0 0 1-5.6 0 2.8 2.8 0 0 1-5.8 0 2.8 2.8 0 0 1-5.6 0Z\"/><path d=\"M5 11.5V20h14v-8.5\"/><path d=\"M10 20v-4.5h4V20\"/></svg></span><h3 class=\"ds-terminal-title\">Tu negocio</h3><p>Todo trabajando junto.</p></li></ol></div>",
+      "css": ".ds-night { background: #252f33; border: 1px solid #36444a; border-radius: 24px; padding: 40px; color: #fff; font-family: 'Barlow', sans-serif; } .ds-nodes { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin: 0; padding: 0; list-style: none; } .ds-nodes li { position: relative; } .ds-conn { position: absolute; top: 28px; left: 56px; right: -40px; height: 1px; background: rgb(62 195 216 / 0.45); } .ds-node { position: relative; display: flex; align-items: center; justify-content: center; width: 56px; height: 56px; border-radius: 9999px; border: 1px solid rgb(62 195 216 / 0.6); background: #1c2427; color: #6fd3e6; } .ds-node svg { width: 24px; height: 24px; } .ds-node-terminal { border: none; background: #3ec3d8; color: #1c2427; } .ds-night h3 { margin: 24px 0 0; font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif; font-size: 1.5rem; font-weight: 600; } .ds-night .ds-terminal-title { color: #6fd3e6; } .ds-night p { margin: 8px 0 0; color: #a9bcc1; line-height: 1.625; }"
+    },
+    {
+      "name": "Process Step",
+      "kind": "custom",
+      "refersTo": "step-numeral",
+      "description": "Process step: 2px ink top rule, large teal display numeral, then the title.",
+      "html": "<div class=\"ds-step\"><span class=\"ds-step-num\">1</span><h3>Nos escribes</h3><p>Por WhatsApp, con tus palabras.</p></div>",
+      "css": ".ds-step { width: 260px; border-top: 2px solid #263033; padding-top: 24px; font-family: 'Barlow', sans-serif; } .ds-step-num { display: block; font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif; font-size: 3.75rem; line-height: 1; font-weight: 600; color: #0f7f8f; font-variant-numeric: tabular-nums; } .ds-step h3 { margin: 16px 0 0; font-family: 'Barlow Semi Condensed', 'Barlow', sans-serif; font-size: 1.5rem; font-weight: 600; color: #263033; } .ds-step p { margin: 8px 0 0; color: #5a6669; line-height: 1.625; }"
+    },
+    {
+      "name": "Conversation Card",
+      "kind": "custom",
+      "refersTo": "card",
+      "description": "Signature hero mock: a phone-style WhatsApp chat, always labeled as an example.",
+      "html": "<div class=\"ds-chat\"><div class=\"ds-chat-head\"><strong>Mycleth</strong><span>en línea</span></div><ol class=\"ds-chat-body\"><li class=\"ds-bubble ds-out\">Hola, quiero un punto de venta.<small>10:02</small></li><li class=\"ds-bubble ds-in\">¡Hola! Claro. ¿Cuántas cajas manejas?<small>10:04</small></li></ol></div>",
+      "css": ".ds-chat { width: 320px; overflow: hidden; border-radius: 28px; border: 1px solid #dfe6e7; background: #fff; box-shadow: 0 2px 4px rgb(38 48 51 / 0.08), 0 24px 48px -12px rgb(38 48 51 / 0.28); font-family: 'Barlow', sans-serif; } .ds-chat-head { display: flex; flex-direction: column; padding: 12px 16px; background: #0b6774; color: #fff; font-size: 15px; line-height: 1.25; } .ds-chat-head span { font-size: 12px; color: #c9e9ee; } .ds-chat-body { display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 16px; list-style: none; background: #eef3f1; font-size: 14px; line-height: 1.375; color: #263033; } .ds-bubble { max-width: 85%; padding: 8px 14px; border-radius: 16px; box-shadow: 0 1px 1px rgb(38 48 51 / 0.08); animation: ds-bubble-in 450ms cubic-bezier(0.16,1,0.3,1) both; } .ds-bubble small { display: block; text-align: right; font-size: 11px; color: #5a6669; } .ds-out { align-self: flex-end; background: #d7f5df; border-bottom-right-radius: 6px; } .ds-in { align-self: flex-start; background: #fff; border-bottom-left-radius: 6px; animation-delay: 180ms; } @keyframes ds-bubble-in { from { opacity: 0; transform: translateY(10px) scale(0.98); } to { opacity: 1; transform: none; } } @media (prefers-reduced-motion: reduce) { .ds-bubble { animation: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Direct Line",
+    "overview": "Mycleth's world is a clean, cool-white product page that behaves like the first message in a conversation. Everything leads to one action, writing to the team on WhatsApp, and the page proves that promise by showing the conversation itself instead of an illustration. The register is the category standard for a technology company (nav, split hero, client logos, services, process, closing call) held to the craft of the best product sites: precise hairlines, soft lift, one confident action color.\n\nThe palette comes straight from the logo. Charcoal ink carries the words, logo teal carries every action, and logo cyan is held back for light on the dark infrastructure band. Headings set in Barlow Semi Condensed echo the condensed wordmark; Barlow keeps the body plain and readable. Surfaces are white cards on a faintly cool paper ground, separated by 1px lines and lifted by soft, ink-tinted shadows.\n\nThe world refuses the generic dark-gradient \"tech agency\" hero, stock-photo handshakes, and anything that reads as corporate distance or overly technical jargon.",
+    "keyCharacteristics": [
+      "Cool near-white paper ground with white surfaces and hairline borders.",
+      "One action color: teal, always on the WhatsApp path.",
+      "Condensed semibold display headings over a plain Barlow body.",
+      "Soft, ink-tinted lift; no hard shadows.",
+      "One charcoal band, with cyan as its only light.",
+      "Line icons drawn on a single 1.75 stroke."
+    ],
+    "rules": [
+      {
+        "name": "The One Action Color Rule",
+        "body": "Solid teal fills belong to the WhatsApp path: the WhatsApp buttons, the closing band, and the hover state of a service row whose action opens WhatsApp (the hero mock may depict teal UI). A teal fill anywhere else is wrong.",
+        "section": "colors"
+      },
+      {
+        "name": "The Cyan After Dark Rule",
+        "body": "Cyan appears only on night or teal grounds, never on paper.",
+        "section": "colors"
+      },
+      {
+        "name": "The Condensed Heads Rule",
+        "body": "Every heading (h1 to h3) uses the display family at weight 600; body and labels never do. Headings balance their lines, paragraphs wrap pretty.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tinted Shadow Rule",
+        "body": "Shadows are tinted with ink (38 48 51) or deep teal, always diffuse with negative spread; never neutral black offsets.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do put a WhatsApp action in reach of every section, using the teal pill (#0f7f8f, hover #0b6774).",
+      "Do set headings in Barlow Semi Condensed 600 with negative tracking (-0.02em display, -0.01em headlines).",
+      "Do separate content with 1px Line (#dfe6e7) hairlines before reaching for a shadow.",
+      "Do draw icons on the 24px grid with a 1.75 stroke and round caps.",
+      "Do honor reduced motion: the bubble rise and smooth scroll both switch off.",
+      "Do label synthetic product mocks as examples."
+    ],
+    "donts": [
+      "Don't use a dark gradient \"tech agency\" hero or stock-photo imagery.",
+      "Don't use solid teal fills outside the WhatsApp path.",
+      "Don't put cyan on the paper ground.",
+      "Don't use hard offset or neutral-black shadows.",
+      "Don't add a second charcoal band; night is reserved for infrastructure.",
+      "Don't promote the chat mock's WhatsApp greens (#eef3f1, #d7f5df) into the palette.",
+      "Don't invent testimonials, metrics, or prices to fill a layout."
+    ]
+  }
+}

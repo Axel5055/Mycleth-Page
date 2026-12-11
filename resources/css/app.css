@@ -1,0 +1,354 @@
+@import 'tailwindcss';
+
+@source '../views';
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+
+@theme {
+    --font-sans:
+        'Barlow', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji',
+        'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-display:
+        'Barlow Semi Condensed', 'Barlow', ui-sans-serif, system-ui, sans-serif;
+
+    --color-paper: #f6f8f8;
+    --color-paper-deep: #edf2f2;
+    --color-line: #dfe6e7;
+    --color-ink: #263033;
+    --color-ink-soft: #3f4a4e;
+    --color-muted: #5a6669;
+    --color-teal-50: #e6f4f6;
+    --color-teal-100: #c9e9ee;
+    --color-teal-500: #1597a8;
+    --color-teal-600: #0f7f8f;
+    --color-teal-700: #0b6774;
+    --color-cyan-300: #6fd3e6;
+    --color-cyan-400: #3ec3d8;
+    --color-night: #1c2427;
+    --color-night-raised: #252f33;
+    --color-night-line: #36444a;
+    --color-night-muted: #a9bcc1;
+    --color-wa: #1fae5b;
+
+    --shadow-card:
+        0 1px 2px rgb(38 48 51 / 0.06), 0 8px 24px -6px rgb(38 48 51 / 0.12);
+    --shadow-float:
+        0 2px 4px rgb(38 48 51 / 0.08), 0 24px 48px -12px rgb(38 48 51 / 0.28);
+
+    --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 5.5rem;
+    }
+
+    body {
+        background: var(--color-paper);
+        color: var(--color-ink);
+    }
+
+    ::selection {
+        background: var(--color-teal-100);
+        color: var(--color-ink);
+    }
+
+    :focus-visible {
+        outline: 2px solid var(--color-teal-500);
+        outline-offset: 3px;
+        border-radius: 6px;
+    }
+
+    h1,
+    h2,
+    h3 {
+        text-wrap: balance;
+    }
+
+    p {
+        text-wrap: pretty;
+    }
+
+    html {
+        scrollbar-color: var(--color-line) transparent;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+    }
+}
+
+@keyframes bubble-in {
+    from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@keyframes card-in {
+    from {
+        opacity: 0;
+        transform: translateY(28px) rotate(var(--card-tilt, 0deg)) scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/*
+ * Floating is built from three independent loops (lift, sway, breathe) that
+ * use the individual translate / rotate / scale properties, so they compose
+ * with each other and with card-in. Their periods do not divide evenly, so
+ * the combined motion keeps changing instead of repeating like a metronome.
+ */
+@keyframes float-lift {
+    0%,
+    100% {
+        translate: 0 0;
+    }
+    50% {
+        translate: 0 var(--float-lift, -12px);
+    }
+}
+
+@keyframes float-sway {
+    0%,
+    100% {
+        rotate: 0deg;
+    }
+    25% {
+        rotate: var(--float-sway, 0.7deg);
+    }
+    75% {
+        rotate: calc(var(--float-sway, 0.7deg) * -1);
+    }
+}
+
+@keyframes float-breathe {
+    0%,
+    100% {
+        scale: 1;
+    }
+    50% {
+        scale: 1.008;
+    }
+}
+
+/* Hero cards land on load, then drift on offset loops so the scene never sits still. */
+@utility animate-hero-ticket {
+    --float-lift: -9px;
+    --float-sway: 0.6deg;
+    animation:
+        card-in 0.9s var(--ease-out-expo) 0.1s both,
+        float-lift 7.3s cubic-bezier(0.45, 0.05, 0.55, 0.95) 1s infinite,
+        float-sway 11.1s cubic-bezier(0.45, 0.05, 0.55, 0.95) 1s infinite,
+        float-breathe 8.9s ease-in-out 1s infinite;
+
+    @media (prefers-reduced-motion: reduce) {
+        animation: none;
+    }
+}
+
+@utility animate-hero-chat {
+    --float-lift: -14px;
+    --float-sway: 0.9deg;
+    animation:
+        card-in 0.9s var(--ease-out-expo) 0.25s both,
+        float-lift 6.1s cubic-bezier(0.45, 0.05, 0.55, 0.95) 0.4s infinite
+            reverse,
+        float-sway 9.7s cubic-bezier(0.45, 0.05, 0.55, 0.95) 0.4s infinite,
+        float-breathe 7.7s ease-in-out 1.2s infinite;
+
+    @media (prefers-reduced-motion: reduce) {
+        animation: none;
+    }
+}
+
+/* Hand-drawn underline that traces itself whenever its heading comes into view. */
+.drawn-underline path {
+    stroke-dasharray: 1;
+    stroke-dashoffset: 1;
+    transition: stroke-dashoffset 0.9s var(--ease-out-expo) 0.35s;
+}
+
+[data-drawn='true'] .drawn-underline path {
+    stroke-dashoffset: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .drawn-underline path {
+        stroke-dashoffset: 0;
+        transition: none;
+    }
+}
+
+@keyframes sheen {
+    0%,
+    60% {
+        transform: translateX(-120%) skewX(-18deg);
+    }
+    100% {
+        transform: translateX(320%) skewX(-18deg);
+    }
+}
+
+/* A soft band of light crossing a card every few seconds. */
+@utility animate-sheen {
+    animation: sheen 5s ease-in-out 1.5s infinite;
+
+    @media (prefers-reduced-motion: reduce) {
+        animation: none;
+        opacity: 0;
+    }
+}
+
+@keyframes pulse-dot {
+    0% {
+        transform: scale(1);
+        opacity: 0.6;
+    }
+    100% {
+        transform: scale(2.6);
+        opacity: 0;
+    }
+}
+
+@utility animate-pulse-dot {
+    animation: pulse-dot 1.8s var(--ease-out-expo) infinite;
+
+    @media (prefers-reduced-motion: reduce) {
+        animation: none;
+        opacity: 0;
+    }
+}
+
+/* Live equipment visuals in the infrastructure bento. */
+@keyframes rec-blink {
+    0%,
+    55% {
+        opacity: 1;
+    }
+    56%,
+    100% {
+        opacity: 0.15;
+    }
+}
+
+@keyframes scan-line {
+    from {
+        transform: translateY(-100%);
+    }
+    to {
+        transform: translateY(420%);
+    }
+}
+
+@keyframes led-blink {
+    0%,
+    100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.25;
+    }
+}
+
+@keyframes meter {
+    0%,
+    100% {
+        transform: scaleX(var(--meter-from, 0.4));
+    }
+    50% {
+        transform: scaleX(var(--meter-to, 0.85));
+    }
+}
+
+@keyframes dash-flow {
+    to {
+        stroke-dashoffset: -28;
+    }
+}
+
+@utility animate-rec {
+    animation: rec-blink 1.6s steps(1, end) infinite;
+}
+
+@utility animate-scan {
+    animation: scan-line 3.2s linear infinite;
+}
+
+@utility animate-led {
+    animation: led-blink var(--led-speed, 1.4s) ease-in-out infinite;
+}
+
+@utility animate-meter {
+    transform-origin: left;
+    animation: meter var(--meter-speed, 3.5s) ease-in-out infinite;
+}
+
+@utility animate-dash-flow {
+    animation: dash-flow 1.2s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .animate-rec,
+    .animate-scan,
+    .animate-led,
+    .animate-meter,
+    .animate-dash-flow {
+        animation: none;
+    }
+
+    .animate-scan {
+        opacity: 0;
+    }
+}
+
+@utility animate-bubble {
+    animation: bubble-in 0.45s var(--ease-out-expo) both;
+
+    @media (prefers-reduced-motion: reduce) {
+        animation: none;
+    }
+}
+
+@utility animate-float {
+    --float-lift: -8px;
+    --float-sway: 0.4deg;
+    animation:
+        float-lift 7.3s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite,
+        float-sway 10.3s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+
+    @media (prefers-reduced-motion: reduce) {
+        animation: none;
+    }
+}
+
+/* Soft wave that expands from the floating WhatsApp button and fades out. */
+@keyframes ripple {
+    0% {
+        opacity: 0.45;
+        transform: scale(1);
+    }
+    75%,
+    100% {
+        opacity: 0;
+        transform: scale(2.1);
+    }
+}
+
+@utility animate-ripple {
+    animation: ripple 3.2s cubic-bezier(0.22, 0.61, 0.36, 1) infinite;
+
+    @media (prefers-reduced-motion: reduce) {
+        animation: none;
+        opacity: 0;
+    }
+}

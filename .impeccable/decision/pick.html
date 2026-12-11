@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <title>Mapa de líneas</title>
+        <style>
+            * {
+                box-sizing: border-box;
+                margin: 0;
+            }
+            body {
+                width: 1440px;
+                height: 900px;
+                overflow: hidden;
+                background: #f6f7f6;
+                font-family: 'Arial Narrow', Arial, sans-serif;
+                color: #2e3436;
+            }
+            nav {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 28px 56px;
+                font-weight: 700;
+                font-size: 18px;
+            }
+            nav b {
+                font-size: 30px;
+                letter-spacing: 0.04em;
+            }
+            h1 {
+                position: absolute;
+                left: 56px;
+                top: 120px;
+                width: 560px;
+                font-size: 76px;
+                line-height: 0.98;
+                font-weight: 900;
+                letter-spacing: -0.02em;
+            }
+            p {
+                position: absolute;
+                left: 56px;
+                top: 470px;
+                width: 480px;
+                font-size: 24px;
+                line-height: 1.35;
+            }
+            .cta {
+                position: absolute;
+                left: 56px;
+                top: 590px;
+                background: #2e3436;
+                color: #fff;
+                padding: 22px 34px;
+                border-radius: 40px;
+                font-size: 24px;
+                font-weight: 700;
+            }
+            svg {
+                position: absolute;
+                left: 640px;
+                top: 90px;
+            }
+            text {
+                font-family: 'Arial Narrow', Arial, sans-serif;
+                font-weight: 700;
+                font-size: 20px;
+                fill: #2e3436;
+            }
+        </style>
+    </head>
+    <body>
+        <nav><b>CLETH</b><span>Líneas · Clientes · Contacto</span></nav>
+        <h1>Una sola línea para todo lo tecnológico de tu negocio.</h1>
+        <p>
+            Software, web e instalación física, con el mismo equipo y trato
+            directo en CDMX.
+        </p>
+        <div class="cta">Escríbenos por WhatsApp</div>
+        <svg width="760" height="760" viewBox="0 0 760 760">
+            <path
+                d="M40 120 H380 V420 H720"
+                stroke="#1aa3b5"
+                stroke-width="22"
+                fill="none"
+                stroke-linecap="round"
+            />
+            <path
+                d="M60 640 H260 L380 420 L520 200 H720"
+                stroke="#4ccbe0"
+                stroke-width="22"
+                fill="none"
+                stroke-linecap="round"
+            />
+            <path
+                d="M380 420 V700"
+                stroke="#4a5154"
+                stroke-width="22"
+                fill="none"
+                stroke-linecap="round"
+            />
+            <g fill="#fff" stroke="#2e3436" stroke-width="6">
+                <circle cx="40" cy="120" r="20" />
+                <circle cx="210" cy="120" r="20" />
+                <circle cx="380" cy="120" r="20" />
+                <circle cx="380" cy="270" r="20" />
+                <circle cx="380" cy="420" r="34" />
+                <circle cx="560" cy="420" r="20" />
+                <circle cx="720" cy="420" r="20" />
+                <circle cx="60" cy="640" r="20" />
+                <circle cx="260" cy="640" r="20" />
+                <circle cx="520" cy="200" r="20" />
+                <circle cx="720" cy="200" r="20" />
+                <circle cx="380" cy="700" r="20" />
+            </g>
+            <text x="20" y="90">Apps</text>
+            <text x="170" y="90">Páginas web</text>
+            <text x="400" y="110">Punto de venta</text>
+            <text x="400" y="275">E-commerce</text>
+            <text x="420" y="470">TU NEGOCIO</text>
+            <text x="540" y="460">Cámaras</text>
+            <text x="660" y="460">Servidores</text>
+            <text x="30" y="690">Marketing</text>
+            <text x="230" y="690">Redes</text>
+            <text x="490" y="180">Nodos</text>
+            <text x="400" y="740">WhatsApp</text>
+        </svg>
+    </body>
+</html>
