@@ -483,15 +483,16 @@ export default function Welcome() {
                         stagger={120}
                         className="mx-auto flex max-w-7xl flex-col gap-6 px-5 py-12 sm:px-8 lg:flex-row lg:items-center lg:gap-12"
                     >
-                        <div className="shrink-0 lg:w-48">
-                            <p className="font-display text-5xl leading-none font-semibold text-teal-600 tabular-nums">
-                                +{clientLogos.length}
-                            </p>
+                        <div className="shrink-0 lg:w-56">
+                            <span
+                                aria-hidden="true"
+                                className="block h-1 w-10 rounded-full bg-teal-600"
+                            />
                             <h2
                                 id="clientes-title"
-                                className="mt-3 text-[15px] leading-snug font-semibold text-ink-soft"
+                                className="mt-4 font-display text-2xl leading-tight font-semibold text-ink"
                             >
-                                Negocios que ya trabajan con nosotros
+                                Negocios destacados que confían en nosotros
                             </h2>
                         </div>
                         {prefersReducedMotion ? (
